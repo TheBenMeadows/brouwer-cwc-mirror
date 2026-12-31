@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/brouwer-cwc-mirror/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/brouwer-cwc-mirror)
+
 # brouwer-cwc-mirror
 
 This repository is an unmodified copy of the table of constant-weight codes at https://aeb.win.tue.nl/codes/Andw.html, maintained by A. E. Brouwer, and of the code files that the page links to under https://aeb.win.tue.nl/codes/cwc/.
